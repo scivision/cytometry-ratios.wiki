@@ -9,12 +9,7 @@ High power LED chip manufacturers include:
 * [Luminus](http://www.luminus.com/)
 * [LED Engin](http://www.ledengin.com/)
 
-<figure>
-<img src="/images/2016/ledengin.jpg" alt="example LED" style="width:40%">
-<figcaption>Typical LED module</figcaption>
-</figure>
+![Typical LED module](/images/2016/ledengin.jpg)
 
-<figure>
-<img src="/images/2016/led_heatsink.jpg" alt="LED on heatsink" style='width:40%'>
-<figcaption>LED on perhaps larger heatsink than necessary. Note thermal paste and power wiring</figcaption>
-</figure>
+
+![LED on perhaps larger heatsink than necessary. Note thermal paste and power wiring](/images/2016/led_heatsink.jpg)
