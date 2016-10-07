@@ -1,3 +1,30 @@
+## Original Open-Source Cytometry Proposal
+
+Open-source/open-hardware development teams have successfully tackled important world problems and have stimulated large corporations to go open source as well--for example, [NightScout](http://www.nightscout.info/) for diabetes.
+Over the past few years, we have sought to develop a point-of-care platform for cell analyses that can be built, used and maintained in resource-poor countries to count and classify blood cells and to detect and identify pathogens such as the parasites that cause malaria, which alone causes hundreds of thousands of deaths per year but which can easily be cured in days if diagnosed promptly.
+The bacteria that cause tuberculosis are another organism that this instrument may be used to detect and discriminate.
+
+In affluent countries, blood cell analysis instruments use flow cytometry, a complex and expensive technology that needs highly trained operators and substantial infrastructure.
+Based on extensive experience developing such apparatus, we have partially prototyped a much smaller, simpler, and cheaper [field-rugged instrument](http://onlinelibrary.wiley.com/doi/10.1002/cyto.a.20903/pdf) that can make the same proven measurements.
+The prototype open-source cytometry unit combines:
+
+* sub-$500 scientific-grade camera (typical smartphone chips lack quantitative characteristics)
+* inexpensive lenses and filters
+* pulsed high-power UV and blue LEDs
+* low-power green and red LEDs
+* embedded microcomputer for control, analysis, and the user interface.
+
+UI choices include an onboard hotspot/webpage, reducing risks of built-in screens getting broken and enabling medical staff to get data directly on smartphones or tablets.
+The instrument, however, would be able to operate without an Internet connection.
+It should be able to be built for less than US$2,000 and run sustainably from solar cells and rechargeable batteries.
+The hardware/software platform developed would be immediately openly disclosed so that it could be built and used by clinicians and researchers  from components widely available abroad.
+The range of applications extend beyond public health, e.g., to environmental and food science.
+
+## How it works
+The device works by pulsing LEDs of known duration, spectrum and intensity onto a microscope slide with a dyed blood sample.
+The dye bonds to particular DNA pairs present in human cells and parasitic organisms also in the blood.
+Knowing the relative ratios of DNA pairs in benign vs. adverse organisms in blood, one can for example estimate likelihood of having a promptly fatal malaria case (~72 hours) or malaria that can be treated less emergently.
+
 ## Working code base
 
 [Intensity Ratio code](https://github.com/scienceopen/cytometry-ratios) – demos finding cells and summing over the cell pixels in order to take intensity ratios. This is a post-processor, it does not control any hardware.
