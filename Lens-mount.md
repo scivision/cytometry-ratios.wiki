@@ -1,0 +1,1 @@
+You will often see scientific cameras with “C” or “CS” mounts. Consumer cameras might use an F mount. Adapters exist to go between mount series. There are even cameras with no mount, where you have to provide your own mount (less likely we’d use those).
