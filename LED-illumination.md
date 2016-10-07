@@ -28,3 +28,25 @@ Note:
 
 
 ![LED on perhaps larger heatsink than necessary. Note thermal paste and power wiring](https://scivision.co/images/2016/led_heatsink.jpg)
+
+
+### LED Diffusers
+To help increase uniformity of LED illumination, inexpensive diffusers are used.
+The LEDs are constructed in rows and columns--diffusers help blend away this illumination structure.
+
+Light pipes might be helpful if vertical clearance is too small.
+
+<figure>
+<img src="/images/2016/led_collector.jpg" alt="LED light collecting lens" style="width:40%">
+<figcaption>LED lens that may not be appropriate due to inability to create collimated lens</figcaption>
+</figure>
+
+## LED power supply
+With the Luminus LEDs, we previously built LDO constant current power supplies providing up to 1 Amp using the OnSemi [CAT4101 PWM switch mode regulator](http://www.onsemi.com/PowerSolutions/product.do?id=CAT4101).
+Note the LEDs are on for short bursts with long rest periods.
+Notice this chip has capability to set fixed coarse current on `RSET` pin and fine current control via `EN/PWM` pin, which can also be used to turn LED on/off.
+A 4.5 V supply (e.g. 3 [D cells](http://data.energizer.com/PDFs/e95.pdf)) is enough for full Luminus SST-10 LED output.
+
+We can also finely adjust via software control LED intensity via constant current power supply (e.g. PWM switch mode) to keep within the dynamic range of the chip.
+
+![CAT4101 circuit](https://scivision.co/images/2016/led_driver.jpg)
