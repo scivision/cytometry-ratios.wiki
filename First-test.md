@@ -1,3 +1,5 @@
+Never (!) point the LEDs at human eyes, even if you think they're off. The emissions may be invisible and damaging to your eyes.
+
 ![first test image](https://github.com/scienceopen/cytometry-ratios/raw/master/doc/cam_config.png)
 
 ![first test optical stack](https://www.scivision.co/images/2016/cyto1stopticstack.jpg)
