@@ -36,10 +36,7 @@ The LEDs are constructed in rows and columns--diffusers help blend away this ill
 
 Light pipes might be helpful if vertical clearance is too small.
 
-<figure>
-<img src="/images/2016/led_collector.jpg" alt="LED light collecting lens" style="width:40%">
-<figcaption>LED lens that may not be appropriate due to inability to create collimated lens</figcaption>
-</figure>
+![led lens](https://scivision.co/images/2016/led_collector.jpg)
 
 ## LED power supply
 With the Luminus LEDs, we previously built LDO constant current power supplies providing up to 1 Amp using the OnSemi [CAT4101 PWM switch mode regulator](http://www.onsemi.com/PowerSolutions/product.do?id=CAT4101).
