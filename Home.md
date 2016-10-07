@@ -1,3 +1,17 @@
+## Block diagram
+
+![block diagram](https://www.scivision.co/images/2016/cyto_block.svg)
+*Open source cytometry conceptual block diagram*
+
+
+## Malaria types of interest for this project
+
+* Plasmodium falciparum - [fatal within as little as 24 hours of symptom onset](http://www.who.int/ith/diseases/malaria/en/). Has 81% adenine-thymine pairs vs. human 60% A-T
+* P. vivax
+* P. ovale
+* P. malariae
+
+
 ## Original Open-Source Cytometry Proposal
 
 Open-source/open-hardware development teams have successfully tackled important world problems and have stimulated large corporations to go open source as well--for example, [NightScout](http://www.nightscout.info/) for diabetes.
