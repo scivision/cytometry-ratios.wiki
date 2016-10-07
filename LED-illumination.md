@@ -9,6 +9,21 @@ High power LED chip manufacturers include:
 * [Luminus](http://www.luminus.com/)
 * [LED Engin](http://www.ledengin.com/)
 
+## LED wavelength
+LED excitation [nm] | measure fluorescence | example
+------------|---------------|---------
+366 (UV)    | green-yellow | Luminus [SST-10UV](http://www.luminus.com/products/Luminus_SST-10UV_Datasheet.pdf)
+470 (dental blue)  | green-yellow | Luminus [SST-10-B](http://www.luminus.com/products/Luminus_SST10-B_Datasheet.pdf)
+660 (deep red)   | absorption | Luminus [SST-10-DR](http://www.luminus.com/products/Luminus_SST10-DR_Datasheet.pdf)
+560 (yellow-green) | verify this is needed  |
+
+Note:
+
+* finite width of LED spectrum: might choose an LED with peak emission wavelength slightly off of our desired wavelength for procurement convenience.
+* red absorption measurement: pigment absorbs more in infected cells
+* FIXME might use 700 nm instead of 660 nm for absorption 
+
+
 ![Typical LED module](https://scivision.co/images/2016/ledengin.jpg)
 
 
