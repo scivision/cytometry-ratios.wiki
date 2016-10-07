@@ -31,4 +31,9 @@ Feel free to edit.
 1. current mounting is a bit fidgety. Perhaps it's OK for now, but as other parts of the system are established, consider how to make more robust mount
 2. how to exclude outside light? Is this lens:filter:lens arrangement the best choice vis LED illumination, or is a dichroic a better overall choice or ... ?
 
+## Field diagnostics / UI
+
+1. establish what user inputs are needed (on/off, start/stop)
+2. establish what user outputs are needed (fail/OK, need calibration, temperature out of range, ready, processsing)
+3. how to communicate with user who may not speak English -- are icons currently though to be the best universal language? Does this drive having a low/medium-resolution LCD built-in instead of a two/four-line alphanumeric display?
 
