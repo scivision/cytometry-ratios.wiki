@@ -1,7 +1,8 @@
 ### Example of camera that might be suitable
 [Basler Dart daA1280-54um](http://www.baslerweb.com/en/products/cameras/area-scan-cameras/dart/daa1280-54um) USB camera with 12-bit 1/3" CMOS Aptina AR0134 chip.
 
-This is just an example, not a final choice.
+[Basler Dart datasheet](http://s.baslerweb.com/media/documents/BAS1603_dart_Broschuere_EN_SAP5052_web.pdf)
+
 This Basler has a nice imaging chip and broad driver support.
 It's easy to underestimate how much of an issue camera drivers can be....
 
