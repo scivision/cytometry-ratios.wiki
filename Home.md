@@ -1,4 +1,5 @@
 ## Block diagram
+This instrument design was inspired in part by the work of [Wittrup et al](https://www.ncbi.nlm.nih.gov/pubmed/7924689) for 1:1 imagery for static cytometry.
 
 ![block diagram](https://www.scivision.co/images/2016/cyto_block.svg)
 *Open source cytometry conceptual block diagram*
