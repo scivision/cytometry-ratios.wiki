@@ -1,6 +1,9 @@
 The Open Source Cytometry project initial prototype is a slide-based static fluorescence cytometer using whole slide 1:1 imaging and polychromatic sequenced LED stimulus. 
 Inexpensive sCMOS technology and single-board computer with GPIO are key enabling technologies for this project.
 
+![Malaria-mosquito life cycle diagram](https://www.scripps.edu/newsandviews/e_20021007/Mosquito_cycle.jpg)
+[*credit: Scripps Research Institute*](https://www.scripps.edu/newsandviews/e_20021007/malaria.html)
+
 ## Block diagram
 This instrument design was inspired in part by the work of [Wittrup et al](https://www.ncbi.nlm.nih.gov/pubmed/7924689) for 1:1 imagery for static cytometry.
 
