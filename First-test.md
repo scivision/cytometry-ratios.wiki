@@ -2,6 +2,9 @@ Never (!) point the LEDs at human eyes, even if you think they're off. The emiss
 
 ![first test image](https://github.com/scienceopen/cytometry-ratios/raw/master/doc/cam_config.png)
 
+Is this England Finder marked at 1 mm intervals? 
+If so, what do we need to change to get a desired 10 mm field-of-view?
+
 ![first test optical stack](https://www.scivision.co/images/2016/cyto1stopticstack.jpg)
 
 Observe a few important parameters. Note that any kind of auto-gain, auto-exposure are not appropriate for science imaging. You need known gains. White balance isn't here because this is a monochrome camera.
