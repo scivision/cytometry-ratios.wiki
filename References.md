@@ -4,6 +4,8 @@
 
 [Flange focal distance](http://www.ptgrey.com/support/downloads/10396) also see [Wikipedia for table](https://en.wikipedia.org/wiki/Flange_focal_distance)
 
+[Comparison of diagnostics for the detection of asymptomatic Plasmodium falciparum infections](http://www.nature.com/nature/journal/v528/n7580_supp_custom/full/nature16039.html)
+
 ### Static Cytometry
 
 [Static cytometry in 1969 Science article](http://science.sciencemag.org/content/166/3903/328)
