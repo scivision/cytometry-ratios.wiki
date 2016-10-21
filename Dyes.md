@@ -2,8 +2,8 @@ SYBR Green I is thought to not be the best choice for this project due to its pr
 
 Candidate dyes:
 
-* PicoGreen
-* Hoechst 33342 -- may require camera filter reconfiguration.
+* PicoGreen - expensive, not as stable as other dyes, but has nice fluorescence properties, flammable
+* Hoechst 33342 - inexpensive, stable, less hazardous
 
 ![](https://scivision.co/images/2016/Hoechst33342.png)
 Fluorescence scan of [Hoechst 33342](https://www.thermofisher.com/order/catalog/product/H3570)
