@@ -10,11 +10,12 @@ This instrument design was inspired in part by the work of [Wittrup et al](https
 
 ## Malaria types of interest for this project
 
-* Plasmodium falciparum - [fatal within as little as 24 hours of symptom onset](http://www.who.int/ith/diseases/malaria/en/). Has 81% adenine-thymine pairs vs. human 60% A-T
-* P. vivax
+* Plasmodium falciparum - [fatal within as little as 24 hours of symptom onset](http://www.who.int/ith/diseases/malaria/en/). 81% A-T
+* P. vivax: 60% A-T
 * P. ovale
 * P. malariae
 
+Human: human 60% A-T
 
 ## Original Open-Source Cytometry Proposal
 
