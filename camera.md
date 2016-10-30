@@ -1,3 +1,10 @@
+## camera interface
+[Basler Dart in Python](https://www.scivision.co/basler-camera-pylon-python-api/)
+
+USB is probably the interface we’re looking for (GigE/Firewire/Camera Link cameras are expensive and we are only taking a few images).
+
+We believe hardware triggering may make the project easier. For our purposes, “software trigger” and “free run” not hardware triggered. “External Trigger” virtually always means hardware triggered.
+
 ### Example of camera that might be suitable
 [Basler Dart daA1280-54um](http://www.baslerweb.com/en/products/cameras/area-scan-cameras/dart/daa1280-54um) USB camera with 12-bit 1/3" CMOS Aptina AR0134 chip.
 
