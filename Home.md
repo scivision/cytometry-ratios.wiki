@@ -9,6 +9,12 @@ Nucleated red blood cells for post-neo-nates are associated with [poor outcomes]
 Malaria are also eukaryotic and we exploit the distinctively high A-T percentage of *P. falciparum* with a pair of dyes selected to reveal the A-T percentage in a quantitative fashion.
 
 ## Block diagram
+Current CBC devices in US cost $10-50K, and are the size of microwave oven. 
+They require due care and don't tolerate shocks and humidity.
+
+For our point-of-care device intended for deployment in very rural and isolated areas, we want a lunchbox size point of care device.
+That is, the patient receives a result on the spot.
+
 This instrument design was inspired in part by the work of [Wittrup et al](https://www.ncbi.nlm.nih.gov/pubmed/7924689) for 1:1 imagery for static cytometry.
 
 ![block diagram](https://www.scivision.co/images/2016/cyto_block.svg)
