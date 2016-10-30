@@ -1,7 +1,14 @@
 ## LED illumination
+
+1. use cheap diffuser to take out led array pattern 
+2. Use simple color glass filters on LED to absorb long-wavelength spillover spectrum without worrying about collimation 
+3. aspheric LED lens to illuminate just area of interest, to not waste power:  8mm x 8mm square will also work for 96 well plate which has 6mm diameter wells
+
+
 The LEDs can't be on too long as the dyes will bleach in a few seconds, making the measurements useless.
 Expected exposures on the order of 1 second.
 Consider that LEDs don't instantaneously turn on and off, as part of an illumination error factor.
+Dyes for our purposes nearly instantly go to full fluorescence.
 
 High power LED chip manufacturers include:
 
