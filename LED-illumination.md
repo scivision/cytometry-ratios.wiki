@@ -9,13 +9,16 @@ High power LED chip manufacturers include:
 * [Luminus](http://www.luminus.com/)
 * [LED Engin](http://www.ledengin.com/)
 
+Note that it's very important to get the LED on a star MCPCB so that you can physically mount the LED simply. 
+If you just get the bare LED you'll need to do a lot of design and need special tools to properly mount the LED.
+
 ## LED wavelength
-LED excitation [nm] | measure fluorescence | example
-------------|---------------|---------
-366 (UV)    | green-yellow | Luminus [SST-10UV](http://www.luminus.com/products/Luminus_SST-10UV_Datasheet.pdf)
-470 (dental blue)  | green-yellow | Luminus [SST-10-B](http://www.luminus.com/products/Luminus_SST10-B_Datasheet.pdf)
-660 (deep red)   | absorption | Luminus [SST-10-DR](http://www.luminus.com/products/Luminus_SST10-DR_Datasheet.pdf)
-560 (yellow-green) | verify this is needed  |
+LED excitation [nm] | measure fluorescence | LED Engin | Luminus
+--------------------|----------------------|-----------|--------
+365 (UV)    | green-yellow | [LZ1-10UV00](http://www.mouser.com/ds/2/228/LZ1-00UV00-257812.pdf) | [SST-10UV](http://www.luminus.com/products/Luminus_SST-10UV_Datasheet.pdf)
+470 (dental blue)  | green-yellow | [LZ1-10DB00](http://www.ledengin.com/files/products/LZ1/LZ1-00DB00.pdf) | [SST-10-B](http://www.luminus.com/products/Luminus_SST10-B_Datasheet.pdf)
+660 (deep red)   | absorption | [LZ1-10R202](http://www.mouser.com/ds/2/228/LZ1-00R202-775776.pdf) | [SST-10-DR](http://www.luminus.com/products/Luminus_SST10-DR_Datasheet.pdf)
+560 (yellow-green) | verify this is needed  | |
 
 Note:
 
