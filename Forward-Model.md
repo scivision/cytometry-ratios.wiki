@@ -47,5 +47,38 @@ Hemoglobin absorbs blue-violet light; historically exploited as mask to eliminat
 * Hemoglobin absorption drops off around 630 nm -- RBC are transparent at 660
 * Hemozoin absorption drops off around 660 nm, much more than hemoglobin.
 
+## more biology
+** NOTE: all numbers in this section should be verified, copied from rapidly scribbled notes.**
+
+* 23-27 Million base pairs malaria, 1 genome.
+* WBC 6 million
+* NRBC 5 billion pairs
+* RBC may have a little RNA fragments, certainly not 6 billion base pairs
+* 32 genomes max in falciparum.  
+* 800-900 megabases max falicparum.  
+* 5 gigabases fully nucleated red cell
+* So falciparum in any case is distinguishable
 
 
+Human cells have 
+
+
+Fully nucleated rbc only in bone marrow normally
+
+
+Malaria patients or anemic patients can have partial nucleus
+Sometimes within range as faliciparum base pairs, but probably not
+Smallest chromosome is 3x falciparum base pairs
+
+
+Hemopoatic progenitor cell (stem cells) have diploid dna, lots of RNA, stem cell reproduces itslef
+Splits into new stem cell and future RBC
+
+
+RBC needs to make hemoglobin to usefully carry oxygen---makes ribosomal RNA and hemoglobal RNA, needs to hold peptide
+
+
+Nucleated red cell, lots of ribosomal RNA, transfer RNA, messenger RNA, and own nucleus. Then it spits out nucleus, stops making RNA
+
+
+RBC has 100000 ribsomes and within 3 days dissolve those and they’re cleaned out
