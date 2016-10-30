@@ -35,3 +35,7 @@ In reality, in a lab under best conditions, a human can detect 12 parasites / μ
 Under less ideal conditions, a human may need 100-200 parasites / uL of blood to detect it.
 
 Many people want to use PCR to find malaria--but it's complicated, requires reagents, operator skill.
+
+## Absorption measurment
+Hemozoin stays in blood for weeks, and other non-malaria parasites make hemozoin e.g. some worms.
+Thus red absorption is not enough to say if it's malaria, but it can be used to help confirm malaria diagnosis from other quantitative measures--specifically AT %
