@@ -44,8 +44,8 @@ Malaria eat hemoglobin and excrete hemozoin, which is birefrigent and paramagnet
 Absorption measurement looks outside region of RBC.
 Hemoglobin absorbs blue-violet light; historically exploited as mask to eliminate RBC from CBC measurement to count white cells. 
 
-* Hemoglobin absorption drops off around 630 nm.
+* Hemoglobin absorption drops off around 630 nm -- RBC are transparent at 660
 * Hemozoin absorption drops off around 660 nm, much more than hemoglobin.
 
 
-Red cells transparent at 660
+
