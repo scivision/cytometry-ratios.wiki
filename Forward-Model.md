@@ -59,26 +59,18 @@ Hemoglobin absorbs blue-violet light; historically exploited as mask to eliminat
 * 5 gigabases fully nucleated red cell
 * So falciparum in any case is distinguishable
 
+* Fully nucleated RBC only in bone marrow normally
+* Malaria patients or anemic patients can have partial nucleus
+* Sometimes within range as faliciparum base pairs, but probably not
+* Smallest human chromosome is 3x falciparum base pairs
 
-Human cells have 
+How to generate new RBC:
+Hemopoatic progenitor cell (stem cells) have diploid dna, lots of RNA, stem cell reproduces itself.
+Splits into new stem cell and future RBC.
 
+RBC needs to make hemoglobin to usefully carry oxygen---makes ribosomal RNA and hemoglobal RNA, needs to hold peptide.
 
-Fully nucleated rbc only in bone marrow normally
+Nucleated red cell: lots of ribosomal RNA, transfer RNA, messenger RNA, and own nucleus. 
+Then it spits out nucleus, stops making RNA
 
-
-Malaria patients or anemic patients can have partial nucleus
-Sometimes within range as faliciparum base pairs, but probably not
-Smallest chromosome is 3x falciparum base pairs
-
-
-Hemopoatic progenitor cell (stem cells) have diploid dna, lots of RNA, stem cell reproduces itslef
-Splits into new stem cell and future RBC
-
-
-RBC needs to make hemoglobin to usefully carry oxygen---makes ribosomal RNA and hemoglobal RNA, needs to hold peptide
-
-
-Nucleated red cell, lots of ribosomal RNA, transfer RNA, messenger RNA, and own nucleus. Then it spits out nucleus, stops making RNA
-
-
-RBC has 100000 ribsomes and within 3 days dissolve those and they’re cleaned out
+RBC has 100000 ribosomes and within 3 days dissolves those and they’re cleaned out
