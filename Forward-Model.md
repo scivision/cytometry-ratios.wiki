@@ -13,6 +13,7 @@ We would like to detect on the order of 1 to 100 *P. falciparum* organisms per Î
 As a reference, a well-trained human can detect 100-200 malaria / Î¼L of blood.
 
 A key human mortality mechanism of *P. falciparum* is:
+
 1. *P. falciparum* infects an RBC
 2. after a couple division cycles of *P. falciparum*, the RBC outer wall becomes sticky. 
 3. RBC sticks to a capillary wall, restricting blood flow, particularly in the human brain. 
