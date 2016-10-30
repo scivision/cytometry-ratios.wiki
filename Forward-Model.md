@@ -39,3 +39,13 @@ Many people want to use PCR to find malaria--but it's complicated, requires reag
 ## Absorption measurment
 Hemozoin stays in blood for weeks, and other non-malaria parasites make hemozoin e.g. some worms.
 Thus red absorption is not enough to say if it's malaria, but it can be used to help confirm malaria diagnosis from other quantitative measures--specifically AT %
+Malaria eat hemoglobin and excrete hemozoin, which is birefrigent and paramagnetic.
+
+Absorption measurement looks outside region of RBC.
+Hemoglobin absorbs blue-violet light; historically exploited as mask to eliminate RBC from CBC measurement to count white cells. 
+
+* Hemoglobin absorption drops off around 630 nm.
+* Hemozoin absorption drops off around 660 nm, much more than hemoglobin.
+
+
+Red cells transparent at 660
