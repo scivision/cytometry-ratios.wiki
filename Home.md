@@ -4,6 +4,10 @@ Inexpensive sCMOS technology and single-board computer with GPIO are key enablin
 ![Malaria-mosquito life cycle diagram](https://www.scripps.edu/newsandviews/e_20021007/Mosquito_cycle.jpg)
 [*credit: Scripps Research Institute*](https://www.scripps.edu/newsandviews/e_20021007/malaria.html)
 
+During their maturation, erythrocytes (red blood cells) eject their organelles, including their nucleus and hence their DNA. 
+Nucleated red blood cells for post-neo-nates are associated with [poor outcomes](https://ccforum.biomedcentral.com/articles/10.1186/cc5932), nonetheless our machine can distinguish between human DNA, chronic malaria and promptly fatal malaria.
+Malaria are also eukaryotic and we exploit the distinctively high A-T percentage of *P. falciparum* with a pair of dyes selected to reveal the A-T percentage in a quantitative fashion.
+
 ## Block diagram
 This instrument design was inspired in part by the work of [Wittrup et al](https://www.ncbi.nlm.nih.gov/pubmed/7924689) for 1:1 imagery for static cytometry.
 
