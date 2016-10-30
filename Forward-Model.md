@@ -14,7 +14,7 @@ As a reference, a well-trained human can detect 100-200 malaria / μL of blood.
 
 A key human mortality mechanism of *P. falciparum* is:
 
-1. *P. falciparum* infects an RBC
+1. *P. falciparum* infects an RBC--at any stage of RBC lifecycle.
 2. after a couple division cycles of *P. falciparum*, the RBC outer wall becomes sticky. 
 3. RBC sticks to a capillary wall, restricting blood flow, particularly in the human brain. 
 4. after 32 divisions of falciparum, the RBC bursts, releasing the falciparum to infect more RBC and multiply again. 
@@ -24,3 +24,14 @@ A key human mortality mechanism of *P. falciparum* is:
 For practical purposes, *P. falciparum* has the highest A-T DNA percentage of any human-borne illness, a factor in point of care diagnosis with our instrument.
 
 Other common disease reference AT %:  E. coli 50%, Staph 70%, TB or pneumonia 30 %
+
+Key parameters:
+
+* human blood 5M RBCs/μL (dependent on age, gender, etc.)
+* human blood 5K-10K WBCs/μL
+
+Poisson determined that if there is 1 parasite per μl, then the microscopist needs to look at 3 μl of blood to have >99% chance of detecting a parasite.
+In reality, in a lab under best conditions, a human can detect 12 parasites / μL of blood.
+Under less ideal conditions, a human may need 100-200 parasites / uL of blood to detect it.
+
+Many people want to use PCR to find malaria--but it's complicated, requires reagents, operator skill.
