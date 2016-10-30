@@ -14,7 +14,7 @@ As a reference, a well-trained human can detect 100-200 malaria / μL of blood.
 
 A key human mortality mechanism of *P. falciparum* is:
 
-1. *P. falciparum* infects an RBC--at any stage of RBC lifecycle.
+1. Haploid *P. falciparum* infects an RBC--at any stage of RBC lifecycle.
 2. after a couple division cycles of *P. falciparum*, the RBC outer wall becomes sticky. 
 3. RBC sticks to a capillary wall, restricting blood flow, particularly in the human brain. 
 4. after 32 divisions of falciparum, the RBC bursts, releasing the falciparum to infect more RBC and multiply again. 
