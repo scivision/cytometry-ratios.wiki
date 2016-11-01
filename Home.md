@@ -1,5 +1,6 @@
 The Open Source Cytometry project initial prototype is a slide-based static fluorescence cytometer using whole slide 1:1 imaging and polychromatic sequenced LED stimulus. 
-Inexpensive sCMOS technology and single-board computer with GPIO are key enabling technologies for this project.
+Multiple characteristics of whole blood are evaluated for a $1 point-of-care field test for falciparum malaria.
+The sensitivity of our field test shall be sensitive enough to assist in eradication of malaria (sensitive to very low levels of falciparum malaria in peripheral blood samples).
 
 ![Malaria-mosquito life cycle diagram](https://www.scripps.edu/newsandviews/e_20021007/Mosquito_cycle.jpg)
 [*credit: Scripps Research Institute*](https://www.scripps.edu/newsandviews/e_20021007/malaria.html)
@@ -12,10 +13,11 @@ Malaria are also eukaryotic and we exploit the distinctively high A-T percentage
 Current CBC devices in US cost $10-50K, and are the size of microwave oven. 
 They require due care and don't tolerate shocks and humidity.
 
-For our point-of-care device intended for deployment in very rural and isolated areas, we want a lunchbox size point of care device.
+For our point-of-care $1 per-test device intended for deployment in very rural and isolated areas, we want a lunchbox size point of care device.
 That is, the patient receives a result on the spot.
 
 This instrument design was inspired in part by the work of [Wittrup et al](https://www.ncbi.nlm.nih.gov/pubmed/7924689) for 1:1 imagery for static cytometry.
+Inexpensive sCMOS technology and single-board computer with GPIO are key enabling technologies for this project.
 
 ![block diagram](https://www.scivision.co/images/2016/cyto_block.svg)
 *Open source cytometry conceptual block diagram*
