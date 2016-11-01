@@ -1,3 +1,5 @@
+## Malaria detection 
+
 [Detection of hemozoin via polarization measurements of scattered red and blue light. Discusses difficulty of eradication (detecting low levels). Gates funded](https://www.osapublishing.org/oe/fulltext.cfm?uri=oe-19-13-12190&id=217394)
 
 ### General background
