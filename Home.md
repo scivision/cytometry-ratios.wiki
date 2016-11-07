@@ -2,8 +2,8 @@ The Open Source Cytometry project initial prototype is a slide-based static fluo
 Multiple characteristics of whole blood are evaluated for a $1 point-of-care field test for falciparum malaria.
 The sensitivity of our field test shall be sensitive enough to assist in eradication of malaria (sensitive to very low levels of falciparum malaria in peripheral blood samples).
 
-![Malaria-mosquito life cycle diagram](https://www.scripps.edu/newsandviews/e_20021007/Mosquito_cycle.jpg)
-[*credit: Scripps Research Institute*](https://www.scripps.edu/newsandviews/e_20021007/malaria.html)
+![](https://github.com/scienceopen/cytometry-ratios/blob/master/ExposureTimes.png)
+*measuring camera linearity vs. exposure time*
 
 During their maturation, erythrocytes (red blood cells) eject their organelles, including their nucleus and hence their DNA. 
 Nucleated red blood cells for post-neo-nates are associated with [poor outcomes](https://ccforum.biomedcentral.com/articles/10.1186/cc5932), nonetheless our machine can distinguish between human DNA, chronic malaria and promptly fatal malaria.
