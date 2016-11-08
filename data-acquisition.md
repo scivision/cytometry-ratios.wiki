@@ -8,7 +8,7 @@ If nothing else, in ARM or lower-end x86, just shuffling bits CPU<-->RAM takes t
 
 0. peripheral blood draw to slide
 1. human inserts slide
-2. human verifies slide is in place via built-in small cheap LCD and/or smartphone display
+2. human verifies slide is detected via built-in cheap LCD
 3. human presses button (hardware or smartphone touchscreen) to start acquisition
 4. UV LED pulses from above slide, synchronized with camera through long-pass filter, capturing dye fluorescence
 5. Blue LED pulses from above slide, synchronized with camera through long-pass filter, capturing dye fluorescence
