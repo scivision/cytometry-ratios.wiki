@@ -6,7 +6,7 @@ In this test, the uniform fluorescence of the uranyl slide is exploited to norma
 item | manufacturer | model | cost [USD]
 -----|--------------|-------|-----------
 Uranyl slide | NIST | SRM 2941 | $3000
-Colloidal glass | Schott | GG 475 | $30
+Colloidal glass | Schott | [GG 475](http://www.edmundoptics.com/optics/optical-filters/longpass-edge-filters/longpass-glass-color-filters/46057/) | $30
 
 Inexpensive [GG 475](http://onlinelibrary.wiley.com/doi/10.1002/cyto.a.22519/full) can be used as a substitute for very expensive NIST fluorescence standard.
 
