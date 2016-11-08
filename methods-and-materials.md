@@ -1,6 +1,7 @@
 # Whole Slide Cytometry: Methods and Materials
 
 ## Materials: Field normalization
+In this test, the uniform fluorescence of the uranyl slide is exploited to normalize measured intensity vs. illumination from each Blue/UV LED.
 
 item | manufacturer | model | cost [USD]
 -----|--------------|-------|-----------
