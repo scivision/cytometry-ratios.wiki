@@ -6,7 +6,7 @@ However, note that processing may involve copying the image worst case to double
 So RAM isn't expected to be a crisis, but as always one will need to be mindful.
 If nothing else, in ARM or lower-end x86, just shuffling bits CPU<-->RAM takes time.
 
-0. blood draw to slide
+0. peripheral blood draw to slide
 1. human inserts slide
 2. human verifies slide is in place via built-in small cheap LCD and/or smartphone display
 3. human presses button (hardware or smartphone touchscreen) to start acquisition
