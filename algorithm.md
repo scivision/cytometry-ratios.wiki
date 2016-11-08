@@ -22,7 +22,7 @@ Cells are ~ 10 micrometer radius.
 
 Candidates for calibration include:
 
-* uniform fluorescent slide (uranyl or GG475)
+* uniformly fluorescent slide (uranyl or GG475)
 * drop of dye with cover slip, intentionally bleach with LED, let it diffuse back, now uniform fluorescence.
 
 Key point: need to get spatial non-uniformity of entire optical system from excitation through filter and each pixel's response for tight 1% intensity calibration.
