@@ -25,10 +25,10 @@ Candidates for calibration include:
 * uniformly fluorescent slide (uranyl or GG475)
 * drop of dye with cover slip, intentionally bleach with LED, let it diffuse back, now uniform fluorescence.
 
-Key point: need to get spatial non-uniformity of entire optical system from excitation through filter and each pixel's response for tight 1% intensity calibration.
-Past 10% error, intensity ratio data is not as useful.
+Key point: need to get spatial non-uniformity of entire optical system from excitation through filter and each pixel's response for tight CV.
+Past 10% CV, intensity ratio data is not as useful.
 
 Illuminated slide from above essentially guarantees non-uniform illumination due to angle.
 This can be calibrated out with uniform fluorescent test target.
 
-We believe 3-4% coefficient of variation is feasible with this hardware setup.
+We believe 3-4% coefficient of variation (CV) is feasible with this hardware setup.
