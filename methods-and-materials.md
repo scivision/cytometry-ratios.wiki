@@ -11,13 +11,13 @@ Colloidal glass | Schott | [GG 475](http://www.edmundoptics.com/optics/optical-f
 Inexpensive [GG 475](http://onlinelibrary.wiley.com/doi/10.1002/cyto.a.22519/full) can be used as a substitute for very expensive NIST fluorescence standard.
 
 ## Materials: microsphere test
-item | manufacturer | model | lot cost [USD]
+item | manufacturer | model | cost [USD]
 -----|--------------|-------|-----------
-slides (25x75mm) | VWR Scientific | [16004-422](https://us.vwr.com/store/product/4646174/vwr-vistavision-microscope-slides-plain-and-frosted) | $35.15
-cover clips 1 oz. (22x22mm) | VWR Scientific | [48366-067](https://us.vwr.com/store/product/4645789/vwr-micro-cover-glasses-square-no-1) | $27.77
+slides (25x75mm) | VWR Scientific | [16004-422](https://us.vwr.com/store/product/4646174/vwr-vistavision-microscope-slides-plain-and-frosted) | 72 / $35.15
+cover clips 1 oz. (22x22mm) | VWR Scientific | [48366-067](https://us.vwr.com/store/product/4645789/vwr-micro-cover-glasses-square-no-1) | 1 oz. / $27.77
 microliter pipette | ThermoFisher Scientific | [Kimble Disposable](https://www.fishersci.com/shop/products/kimble-disposable-micro-capillary-pipets-5/p-163209) | 1000 / $320
-6 micron cal bead | Polysciences, Inc. | [23519](http://www.polysciences.com/default/flow-check-high-intensity-alignment-grade-particles-600m-yg) | $306
-2 micron cal bead | Polysciences, Inc. | [18604](http://www.polysciences.com/default/fluoresbrite-yg-microspheres-calibration-grade-200956m) |  $238
+6 micron cal bead | Polysciences, Inc. | [23519](http://www.polysciences.com/default/flow-check-high-intensity-alignment-grade-particles-600m-yg) | 10 mL / $306
+2 micron cal bead | Polysciences, Inc. | [18604](http://www.polysciences.com/default/fluoresbrite-yg-microspheres-calibration-grade-200956m) | 10 mL /  $238
 
 
 ## Methods: England Finder test
