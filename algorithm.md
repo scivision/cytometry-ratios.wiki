@@ -31,4 +31,4 @@ Past 10% error, intensity ratio data is not as useful.
 Illuminated slide from above essentially guarantees non-uniform illumination due to angle.
 This can be calibrated out with uniform fluorescent test target.
 
-Howard believes 3-4% intensity error is feasible with this hardware setup.
+We believe 3-4% coefficient of variation is feasible with this hardware setup.
