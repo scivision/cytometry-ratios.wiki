@@ -2,7 +2,7 @@ The Open Source Cytometry project initial prototype is a slide-based static fluo
 Multiple characteristics of whole blood are evaluated for a $1 point-of-care field test for falciparum malaria.
 The sensitivity of our field test shall be sensitive enough to assist in eradication of malaria (sensitive to very low levels of falciparum malaria in peripheral blood samples).
 
-![](https://github.com/scienceopen/cytometry-ratios/blob/master/ExposureTimes.png)
+![](https://github.com/scivision/cytometry-ratios/blob/master/ExposureTimes.png)
 *measuring camera linearity vs. exposure time*
 
 During their maturation, erythrocytes (red blood cells) eject their organelles, including their nucleus and hence their DNA. 
@@ -61,9 +61,9 @@ Knowing the relative ratios of DNA pairs in benign vs. adverse organisms in bloo
 
 ## Working code base
 
-[Intensity Ratio code](https://github.com/scienceopen/cytometry-ratios) – demos finding cells and summing over the cell pixels in order to take intensity ratios. This is a post-processor, it does not control any hardware.
+[Intensity Ratio code](https://github.com/scivision/cytometry-ratios) – demos finding cells and summing over the cell pixels in order to take intensity ratios. This is a post-processor, it does not control any hardware.
 
-[Raspberry Pi NoIR raw Bayer image acquisition](https://github.com/scienceopen/raspberrypi_raw_camera) – this code helped us see that cameras such as Pi NoIR have great difficulty maintaining the ~ 1% intensity stability needed for quantitative cell image ratios re: stained slides.
+[Raspberry Pi NoIR raw Bayer image acquisition](https://github.com/scivision/raspberrypi_raw_camera) – this code helped us see that cameras such as Pi NoIR have great difficulty maintaining the ~ 1% intensity stability needed for quantitative cell image ratios re: stained slides.
 
 ## Working specifications
 If something is frustrating, let's discuss. 
